@@ -8,7 +8,7 @@ router.post("/add/:id", async (req, res) => {
   let tag = null;
   try {
     const response = await fetch(
-      "https://hackofiesta-1-f4m2.onrender.com/classify/",
+      "https://hackofiesta-2-34h6.onrender.com/classify/",
       {
         method: "POST",
         headers: {

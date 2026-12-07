@@ -503,7 +503,7 @@ export async function getDoctorType(healthIssue) {
   // console.log(healthIssue);
   try {
     const response = await fetch(
-      `https://hackofiesta-369j.onrender.com/predict/`,
+      `https://hackofiesta-p014.onrender.com/predict/`,
       {
         method: "POST",
         headers: {
@@ -684,7 +684,7 @@ export async function updateUserProfilePicture(userId, accessToken, formData) {
 
 export async function chatBot(message) {
   const response = await fetch(
-    `https://hackofiesta-5fik.onrender.com/faq/?query="${message}"`,
+    `https://hackofiesta-1-j4ot.onrender.com/faq/?query="${message}"`,
   );
 
   if (!response.ok) {
